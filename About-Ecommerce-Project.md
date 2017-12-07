@@ -8,13 +8,13 @@ This project help you to understand the basic feature and advance feature of **H
 3. See Cart detail (Item Available in their cart)
 4. Search Product
 ## Features for Member of the Website
-1.Login
-2.See all product that available on website
-3.Search Product
-4.Check Out
-5.order detail
-6.Make payment using Paypal/Credit card/Debit Card
-7.Track Status of product
+1. Login
+2. See all product that available on website
+3. Search Product
+4. Check Out
+5. order detail
+6. Make payment using Paypal/Credit card/Debit Card
+7. Track Status of product
 
 Website Also provide suggestion to its user on the basis of their Previous shopping or on the basis of Search History.
 # About Developer
